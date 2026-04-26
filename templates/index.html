@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Healthcare</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Select Language & Department</h2>
+
+    <form action="/save_selection" method="post">
+        <select name="language">
+            <option>English</option>
+            <option>Hindi</option>
+            <option>Kannada</option>
+            <option>Tamil</option>
+            <option>Telugu</option>
+            <option>Malayalam</option>
+            <option>Marathi</option>
+        </select>
+
+        <select name="department">
+            <option>General</option>
+            <option>Gynecology</option>
+            <option>Orthopedic</option>
+            <option>Cardiology</option>
+            <option>Neurology</option>
+            <option>Pediatric</option>
+            <option>ENT</option>
+            <option>Oncology</option>
+        </select>
+
+        <br>
+        <button type="submit">Continue</button>
+    </form>
+</div>
+
+</body>
+</html>

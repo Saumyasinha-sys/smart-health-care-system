@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Questions</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Question {{ index }} / {{ total }}</h2>
+
+    <h3>{{ question }}</h3>
+
+    <form method="post">
+        <button name="answer" value="yes">{{ t.yes }}</button>
+        <button name="answer" value="no">{{ t.no }}</button>
+    </form>
+</div>
+
+</body>
+</html>

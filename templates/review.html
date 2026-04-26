@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Review</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>{{ t.review }}</h2>
+
+    <table>
+        <tr>
+            <th>Symptom</th>
+            <th>Answer</th>
+            <th>Edit</th>
+        </tr>
+
+        {% for item in review_data %}
+        <tr>
+            <td>{{ item.symptom }}</td>
+            <td>{{ item.answer }}</td>
+            <td><a href="/edit/{{ loop.index0 }}">Edit</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <a href="/result">
+        <button>{{ t.submit }}</button>
+    </a>
+</div>
+
+</body>
+</html>
+

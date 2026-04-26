@@ -1,0 +1,20 @@
+[
+    {
+        "name": "saumya sinha",
+        "age": "20",
+        "gender": "Female",
+        "department": "Pediatric",
+        "symptoms": [
+            "fever",
+            "cough",
+            "vomiting",
+            "diarrhea",
+            "rash",
+            "irritability",
+            "loss_of_appetite",
+            "sleep_disturbance",
+            "weight_loss",
+            "runny_nose"
+        ]
+    }
+]

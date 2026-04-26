@@ -1,0 +1,23 @@
+<h2>Enter Patient Details</h2>
+
+<form action="/questions" method="post">
+
+<input type="hidden" name="department" value="{{ dept }}">
+<input type="hidden" name="language" value="{{ lang }}">
+
+<label>Name:</label>
+<input type="text" name="name" required><br><br>
+
+<label>Age:</label>
+<input type="number" name="age" required><br><br>
+
+<label>Gender:</label>
+<select name="gender">
+    <option>Male</option>
+    <option>Female</option>
+</select>
+
+<br><br>
+<button type="submit">Next</button>
+
+</form>
